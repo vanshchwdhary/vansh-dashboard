@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small extra styles */
+body {
+  @apply bg-gray-100 dark:bg-gray-900;
+}
